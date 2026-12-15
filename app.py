@@ -11,7 +11,8 @@ def home():
     </head>
     <body style="font-family: Arial; text-align: center; background-color: #f0f8ff; padding: 50px;">
 
-        <h1>Welcome to My CI/CD Project!</h1>
+        <h1>Welcome to My Automated CI/CD Project!</h1>
+        <h2>Build Version: 2</h2>
 
         <h2>Python Flask Application</h2>
 
