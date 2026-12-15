@@ -35,6 +35,15 @@ def health():
         "application": "my-cicd-project"
     })
 
+@app.route("/version")
+def version():
+    return jsonify({
+        "application": "my-cicd-project",
+        "version": "4",
+        "status": "deployed",
+        "platform": "Minikube Kubernetes"
+    })
+
 if __name__ == "__main__":
     app.run(host="0.0.0.0", port=5000)
 # GitHub webhook CI/CD test
